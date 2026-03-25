@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AIBOU Gym - 非エンジニア経営者のための、AI筋肉を鍛える伴走型パーソナルトレーニング。">
+    <title>AIBOU Gym | AIと共に創造することを、毎日の習慣にする。</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">AIBOU <span>Gym</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#concept">Concept</a></li>
+                    <li><a href="#program">Program</a></li>
+                    <li><a href="#tools">Tools</a></li>
+                    <li><a href="#price">Price</a></li>
+                    <li><a href="#profile">Profile</a></li>
+                </ul>
+            </nav>
+            <a href="#cta" class="header-btn">体験セッションを予約する</a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-btn" aria-label="Menu" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Nav -->
+        <nav class="mobile-nav" id="mobile-nav">
+            <ul class="mobile-nav-list">
+                <li><a href="#concept">Concept</a></li>
+                <li><a href="#program">Program</a></li>
+                <li><a href="#tools">Tools</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#cta" class="mobile-nav-cta">体験セッションを予約する</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg">
+                <img src="images/hero-bg.png" alt="AIBOU Gym Background" class="hero-image" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23f0f0f5\'/></svg>'">
+            </div>
+            <div class="hero-content fade-up text-center">
+                <div class="hero-acronym">
+                    <span class="acronym-text">
+                        <span class="initial">A</span><span class="initial">I</span> 
+                        <span class="initial">B</span>usiness 
+                        <span class="initial">O</span>rchestration 
+                        <span class="initial">U</span>nit
+                        <span class="acronym-gym">Gym</span>
+                    </span>
+                </div>
+                <h1 class="hero-title">
+                    AIと共に創造することを、<br class="pc-only">
+                    毎日の習慣にする。
+                </h1>
+                <p class="hero-subtitle">
+                    非エンジニア経営者のための、<br class="pc-only">
+                    AI筋肉を鍛える伴走型パーソナルトレーニング。<br>
+                    「作る」を、あなたの強力な武器に。
+                </p>
+                <div class="hero-cta-wrapper">
+                    <a href="#cta" class="btn btn-primary">まずは体験セッションへ</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Intro Section (WHY) -->
+        <section id="concept" class="intro section">
+            <div class="container fade-up">
+                <span class="section-badge">WHY AIBOU Gym</span>
+                <h2 class="section-title">大いなる川を渡る</h2>
+                <div class="intro-content">
+                    <div class="intro-story">
+                        <p class="mb-4">「AIがいれば誰でも作れる」という言葉と、現実に横たわる「大いなる川」。<br>黒い画面に浮かぶ文字、次々と現れる専門用語、AIとの噛み合わない対話。</p>
+                        <p class="strong-text mb-6">その川を渡る唯一の方法は、日々のトレーニングです。</p>
+                        <p>一度「AI筋肉」を鍛え上げれば、技術の進歩を恐れるのではなく、相棒（AIBOU）として使いこなせるようになります。私たちは、あなたがその川を越え、自分だけの武器を創り出せるようになるまで、徹底的に伴走します。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Program Section -->
+        <section id="program" class="program section bg-light">
+            <div class="container">
+                <div class="text-center fade-up">
+                    <span class="section-badge">PROGRAM</span>
+                    <h2 class="section-title">トレーニング内容</h2>
+                    <p class="section-desc">「教えてもらう」のではなく、「自走できるようになる」ためのジム。</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card fade-up" style="transition-delay: 0.1s;">
+                        <div class="feature-icon">01</div>
+                        <h3>対話のチューニング</h3>
+                        <p>AIから最高の出力を引き出すための「インプットの質」を徹底追求します。曖昧な指示を具体的なプロンプトに変換する技術を身につけます。</p>
+                    </div>
+                    <div class="feature-card fade-up" style="transition-delay: 0.2s;">
+                        <div class="feature-icon">02</div>
+                        <h3>Vibeの実践</h3>
+                        <p>コードを書かずに、AIと響き合いながらプロダクトを組み上げる感覚（Vibe）を習得。アイデアがそのまま形になる体験を提供します。</p>
+                    </div>
+                    <div class="feature-card fade-up" style="transition-delay: 0.3s;">
+                        <div class="feature-icon">03</div>
+                        <h3>習慣化サポート</h3>
+                        <p>筋トレのように日々AIと向き合い、自らの手で修正・改善を繰り返すサイクルを構築。「わかる」を「できる」に変えます。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools & Roadmap Section -->
+        <section id="tools" class="tools-roadmap section">
+            <div class="container">
+                <div class="two-columns">
+                    <!-- Tools -->
+                    <div class="tools-col fade-up">
+                        <span class="section-badge">TOOLS</span>
+                        <h2 class="section-title">対応ツール</h2>
+                        <p class="mb-6 text-gray">最新かつ実践的なツール群を使いこなす技術を伝授します。</p>
+                        <ul class="tool-list">
+                            <li>
+                                <div class="tool-bullet"></div>
+                                <span>Antigravity / VS Code</span>
+                            </li>
+                            <li>
+                                <div class="tool-bullet"></div>
+                                <span>Claude Code / Codex</span>
+                            </li>
+                            <li>
+                                <div class="tool-bullet"></div>
+                                <span>その他、あなたの業務に最適なAIスタックの選定</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Roadmap -->
+                    <div class="roadmap-col fade-up" style="transition-delay: 0.2s;">
+                        <span class="section-badge">ROADMAP</span>
+                        <h2 class="section-title">全8回のロードマップ</h2>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>Phase 1：環境構築とVibeの体感</h4>
+                                    <p>AntigravityやVS Codeのセットアップ。「呪文」を使いこなし、最初の成功体験を味う。</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>Phase 2：実践プロジェクト伴走</h4>
+                                    <p>実際の業務課題を解決するツールを、対話を通じてその場で実装。実利に直結する開発。</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>Phase 3：自律とメンテナンス</h4>
+                                    <p>エラーを一人で解決し、日常的にツールを育てる「筋肉」を完成させ、卒業へ。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Price & Location Section -->
+        <section id="price" class="price-location section bg-light">
+            <div class="container">
+                <div class="text-center fade-up">
+                    <span class="section-badge">SYSTEM & PRICE</span>
+                    <h2 class="section-title">料金・受講スタイル</h2>
+                </div>
+
+                <div class="location-cards fade-up">
+                    <div class="location-card">
+                        <h3 class="location-title">📍 リアル（対面）</h3>
+                        <p><strong>逗子エリア（ガクチョーの拠点等）</strong></p>
+                        <p class="text-sm text-gray mt-2">※隣で同じ画面を見ながら、細かなニュアンスや「バイブ」を直接伝授します。</p>
+                    </div>
+                    <div class="location-card">
+                        <h3 class="location-title">💻 オンライン</h3>
+                        <p><strong>Zoom / Screen Sharing</strong></p>
+                        <p class="text-sm text-gray mt-2">※場所を選ばず、ご自身の集中できる環境でトレーニング可能です。</p>
+                    </div>
+                </div>
+
+                <div class="pricing-table-wrapper fade-up" style="transition-delay: 0.2s;">
+                    <div class="pricing-card focus">
+                        <div class="pricing-header">
+                            <h3>8回チケット</h3>
+                            <div class="price"><span>¥</span>105,600<span class="tax">（税込）</span></div>
+                            <p class="pricing-desc">1.5時間×8回セッション ＋ LINEサポート付</p>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li>入会金: <s>33,000円</s> → <strong>キャンペーンにつき 0円</strong></li>
+                                <li>LINEサポート: 24時間送信OK（原則24時間以内返信）</li>
+                                <li>画面キャプチャやログ共有を通じた日々の「筋トレ」伴走</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="pricing-card basic">
+                        <div class="pricing-header">
+                            <h3>体験セッション</h3>
+                            <div class="price"><span>¥</span>5,500<span class="tax">（税込）</span></div>
+                            <p class="pricing-desc">90分の成功体験</p>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li>まずはAIと作る楽しさを実感</li>
+                                <li><strong>当日成約でキャッシュバックあり</strong></li>
+                            </ul>
+                        </div>
+                        <div class="pricing-action">
+                            <a href="#cta" class="btn btn-outline">体験に申し込む</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profile Section -->
+        <section id="profile" class="profile section">
+            <div class="container">
+                <div class="profile-wrapper fade-up">
+                    <div class="profile-image">
+                        <img src="images/trainer.jpg" alt="コーチ 塚越 暁" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23e0e0eb\'/></svg>'">
+                    </div>
+                    <div class="profile-content">
+                        <span class="section-badge">COACH</span>
+                        <h2 class="profile-name">塚越 暁 <span>（ガクチョー / つかちゃん）</span></h2>
+                        <p class="profile-desc">
+                            逗子在住、HARAPPA株式会社代表。原っぱ大学ガクチョー。<br>
+                            非エンジニアながらAIを相棒にAI開発を日常に取り入れる。デジタル原っぱ大学主催。<br><br>
+                            エンジニアではないからこそ、初心者の「わからない」に100%共感し、川の向こう岸まで伴走します。
+                        </p>
+                        <div class="profile-links">
+                            <a href="https://harappa-daigaku.jp/" target="_blank" rel="noopener">原っぱ大学 Webサイト</a>
+                            <a href="https://digital.harappa-daigaku.jp/" target="_blank" rel="noopener">デジタル原っぱ大学</a>
+                            <a href="https://note.com/harappa_gakucho" target="_blank" rel="noopener">note</a>
+                            <a href="https://open.spotify.com/show/6rWM0tL2LwJYjp2bHqANmo?si=38ef76d796074492" target="_blank" rel="noopener">Spotify (Podcast)</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="cta" class="cta-section section">
+            <div class="container text-center fade-up">
+                <h2 class="cta-title">まずは体験セッションで、<br>AI筋肉の第一歩を。</h2>
+                <div class="cta-buttons">
+                    <a href="https://docs.google.com/forms/" target="_blank" rel="noopener" class="btn btn-primary btn-large">体験セッションを予約する</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">AIBOU <span>Gym</span></div>
+                <p class="footer-copy">&copy; 2026 HARAPPA Inc. / AIBOU Gym. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
