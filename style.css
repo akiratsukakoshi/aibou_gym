@@ -789,6 +789,10 @@ ul {
         grid-template-columns: 1fr;
     }
     
+    .section-title {
+        font-size: 1.75rem;
+    }
+    
     .profile-wrapper {
         grid-template-columns: 1fr;
     }
